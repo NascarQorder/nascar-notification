@@ -1,9 +1,11 @@
 {
   "kalshi": {
+    "KXNASCARAUTO-27": "NASCAR Auto Parts Series Driver Championship",
     "KXNASCARAUTOPARTSSERIES-NAPS26": "NASCAR O'Reilly Auto Parts Series Champion",
     "KXNASCARBIGGESTMOVER-DOLT26": "Dollar Tree 301: Biggest Mover",
     "KXNASCARBIGGESTMOVER-ENJI26": "Enjoy Illinois 300: Biggest Mover",
     "KXNASCARCHALLENGE-26": "NASCAR In-Season Challenge Winner",
+    "KXNASCARCUP-27": "NASCAR Cup Series Driver Championship",
     "KXNASCARCUPSEASON-26": "NASCAR Cup Series Regular Season Champion",
     "KXNASCARCUPSERIES-NCS26": "NASCAR Cup Series Champion",
     "KXNASCARFASTLAP-BASPSN26": "NASCAR Bass Pro Shops Night Race: Fastest Lap",
@@ -187,10 +189,11 @@
     "KXNASCARTOPTEAM-WIN2PB26": "NASCAR Winn-Dixie 250 Powered by Coca-Cola  Team Winner",
     "KXNASCARTOPTEAM-XFIN26": "NASCAR Xfinity 500: Top Team",
     "KXNASCARTOPTEAM-YEL26": "NASCAR YellaWood 500: Top Team",
+    "KXNASCARTRUCK-27": "NASCAR Truck Series Driver Championship",
     "KXNASCARTRUCKSERIES-NTS26": "NASCAR Truck Series Champion"
   },
   "kalshi_seeded": true,
-  "last_checked": "2026-12-17T08:22:27+00:00",
+  "last_checked": "2026-12-17T15:15:13+00:00",
   "oddsapi": {},
   "oddsapi_seeded": true,
   "watching": {}
